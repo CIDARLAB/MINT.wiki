@@ -3,7 +3,6 @@ Welcome to the mint wiki !
 # Overview of the wiki:
 
 1. Netlist Rules and Examples
-1. Device Declaration
 1. Primitives
 1. Predefined Modules
 1. Creating Custom Modules
