@@ -51,6 +51,8 @@ numbered as shown in the Figure. It may contain an arbitrary number of chambers.
 A square cell trap, CellTrapS, contains 4 chambers at a 4 way junction. It has
 4 terminals numbered as shown in figure the Figure. The size of chambers may vary,
 but this structure is restricted to 4 chambers only.
+
+
 <img src="/CIDARLAB/mint/wiki/img/cellTrapS.jpg" width="300">
 
 ##Mixer
