@@ -10,6 +10,8 @@
 | Valve            |` ‘VALVE’ ID ‘on’ ID ‘w=’ INT ‘l=’ INT ‘;’   `                                                                                                        |
 
 #Description of the Primitives
+
+
 ##Port
 A Port represents a location on the device where fluid or air may enter and leave. Port
 objects may be declared on both the flow and control layer. It has one parameter, the
@@ -17,12 +19,16 @@ radius, which must be given in microns. A diagram of the parameters and numberin
 and location of the terminals is shown in the Figure. Multiple ports may be declared 
 in the same statement provided they have the same radius.
 
+<img src="../img/portNode.jpg" width="500">
+
 ##Node
 A Node represents a location on the device where one or more channels on the same
 layer may intersect. It has no parameters, and its size is determined by the widths
 of the channels connecting to it. Up to four channels may intersect at a node. A
 diagram of the numbering and locations of the terminals is shown in the Figure.
 Multiple nodes may be declared in the statement.
+
+
 
 ##Cell Trap
 A CellTrap represents a structure for growing cells for microscopy. I based this
@@ -37,12 +43,15 @@ number of chambers. A CellTrap may only be declared on the flow layer. Multiple 
 in the same statement provided they are of the same subclass and have the same
 parameters.
 
+<img src="../img/cellTrapL.jpg" width="500">
+
+
 A long cell trap, CellTrapL, may be horizontal or vertical and has two terminals
 numbered as shown in the Figure. It may contain an arbitrary number of chambers.
 A square cell trap, CellTrapS, contains 4 chambers at a 4 way junction. It has
 4 terminals numbered as shown in figure the Figure. The size of chambers may vary,
 but this structure is restricted to 4 chambers only.
-
+<img src="../img/cellTrapS.jpg" width="250">
 
 ##Mixer
 A Mixer represents a serpentine mixer used for mixing two fluids. The details of the
@@ -52,6 +61,7 @@ the length of bend, and the width of the channel. This structure may be horizont
 or vertical and has two terminals. It may only be declared in the flow layer. The
 parameters and terminal numbering are in the Figure.
 
+<img src="../img/mixer.jpg" width="500">
 
 ##Valve
 A Valve represents a location on the control layer that may be distended through
@@ -64,6 +74,8 @@ channel width, and the valve length is 3 times channel width. For a vertical flo
 channel, the valve width is 3 times channel width, and the valve length is 1.5 times
 channel width. The parameters and terminal numbering are shown in the Figure.
 
+<img src="../img/valve.jpg" width="500">
+
 As an application note, if the valve is placed on a horizontal channel, control
 layer connections should not be made to terminals 1 and 3. Likewise, if the valve
 is placed on a vertical flow channel, control layer connections should not made to
@@ -71,6 +83,8 @@ terminals 2 and 4. Doing so would cause a control channel to be physically on to
 of a flow channel, which would violates design rules for multilayer soft lithography.
 This structure is valid for valves made with multilayer soft lithography. Section 3.3.5
 covers valve designs for alternative fabrication methods.
+
+<img src="../img/valve3D.jpg" width="500">
 
 ##Channel
 
@@ -81,8 +95,12 @@ Figure. Both the source and target components must have already been declared in
 both components must have a valid terminal. Channels only go between two terminals
 and may only connect at 90 degree angles.
 
+<img src="../img/channel.jpg" width="500">
+
 ##Net
 A Net represents a set of channels originating from a single source. All channels in
 a net share the same source component and the same source terminal. A Net may
 only be declared on the control layer at this time. The Figure shows the usage of the
 net statement. When declaring a net, the target closest to the source must be first in the list of targets.
+
+<img src="../img/net.jpg" width="500">
