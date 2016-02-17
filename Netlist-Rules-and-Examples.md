@@ -1,4 +1,7 @@
 # The Netlist
+
+The Mint/netlist file is a plain text file that has the extension '.uf' (eg. device.uf).
+
 **The basic structure of the netlist as follows:**
 
 1. (Optional) Import the modules you will need to use in the design.
