@@ -90,7 +90,7 @@ covers valve designs for alternative fabrication methods.
 
 | Primitive        | Syntax                                                                                                                                             |
 |------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| Channel             | `'Channel’ ID from ID to ID 'w='INT ‘;’  `                                                                                                             |
+| Channel             | `'Channel’ ID from ID INT to ID INT 'w='INT ‘;’  `                                                                                                             |
 
 ##Channel
 
