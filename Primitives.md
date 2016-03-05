@@ -88,6 +88,10 @@ covers valve designs for alternative fabrication methods.
 
 <img src="/CIDARLAB/mint/wiki/img/valve3D.jpg" width="500">
 
+| Primitive        | Syntax                                                                                                                                             |
+|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| Channel             | `'Channel’ ID from ID to ID 'w='INT ‘;’  `                                                                                                             |
+
 ##Channel
 
 A Channel represents a connection between two structures on a microfluidic device.
