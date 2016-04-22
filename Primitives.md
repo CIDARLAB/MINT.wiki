@@ -6,7 +6,7 @@
 | Node             | `‘NODE’ ID (‘,’ ID)* ‘;' `                                                                                                                           |
 | Long Cell Trap   | `(‘V’ |‘H’) ‘LONG CELL TRAP’ ID (‘,’ ID)* ‘numCham-bers=’ INT ‘chamberWidth=’ INT ‘chamberLength=’INT ‘chamberSpacing=’ INT ‘channelWidth=’ INT ‘;’ `|
 | Square Cell Trap | `‘SQUARE CELL TRAP’ ID (‘,’ ID )* ‘chamberWidth=’INT ‘chamberLength=’ INT ‘chamberSpacing=’ INT‘channelWidth=’ INT ‘;’ `                             |
-| Mixer            | `(‘V’ |‘H’) ‘MIXER’ ID ‘numBends=’ INT ‘bendSpac-ing=’ INT ‘bendLength=’ INT ‘channelWidth=’ INT ‘;’                                                `|
+| Mixer            | `(‘V’ |‘H’) ‘MIXER’ ID ‘numBends=’ INT ‘bendSpacing=’ INT ‘bendLength=’ INT ‘channelWidth=’ INT ‘;’                                                `|
 | Valve            |` ‘VALVE’ ID ‘on’ ID ‘w=’ INT ‘l=’ INT ‘;’   `                                                                                                        |
 
 #Description of the Primitives
