@@ -15,6 +15,30 @@ The Mint/netlist file is a plain text file that has the extension '.uf' (eg. dev
 
 <video src="/CIDARLAB/mint/wiki/img/Netlist-Rules-and-Examples/Mint-Example.mp4" width="640" height="400" controls preload></video>
 
+### Step 1 - Create a device
+
+![Step 1](/CIDARLAB/mint/wiki/img/Netlist-Rules-and-Examples/0c.png)
+
+### Step 2 - Create Ports and Cell Traps
+
+![Step 2](/CIDARLAB/mint/wiki/img/Netlist-Rules-and-Examples/1c.png)
+
+### Step 3 - Create channels to connect the components
+
+![Step 1](/CIDARLAB/mint/wiki/img/Netlist-Rules-and-Examples/2c.png)
+
+### Step 4 - Create a Port in the Control Layer
+
+![Step 1](/CIDARLAB/mint/wiki/img/Netlist-Rules-and-Examples/3c.png)
+
+### Step 5 - Create valves on the Flow Layer channels
+
+![Step 1](/CIDARLAB/mint/wiki/img/Netlist-Rules-and-Examples/4c.png)
+
+### Step 6 - Create a Net to connect all the Control Layer Channels
+
+![Step 1](/CIDARLAB/mint/wiki/img/Netlist-Rules-and-Examples/5c.png)
+
 **Summary of the basic MINT device structure**
 
 ```
@@ -39,4 +63,3 @@ LAYER CONTROL
 END LAYER
 
 ```
-
