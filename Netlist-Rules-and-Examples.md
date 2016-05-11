@@ -11,7 +11,7 @@ The Mint/netlist file is a plain text file that has the extension '.uf' (eg. dev
 1. Within each layer declare the components and channels on that layer.
 1. (Optional) Within each layer, set the position of the components in that layer.
 
-## Simple Device Tutorial
+## A Simple Device Tutorial
 
 <video src="/CIDARLAB/mint/wiki/img/Netlist-Rules-and-Examples/Mint-Example.mp4" width="640" height="400" controls preload></video>
 
