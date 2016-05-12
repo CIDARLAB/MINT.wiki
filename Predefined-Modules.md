@@ -9,15 +9,15 @@ only module that can be declared in the control layer is a PortBank.
 
 | Statement                       | Syntax                                                                                                                                                                                                   |
 |---------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Port Bank                       | ‘V’ ‘BANK’ ID ‘of’ INT ‘PORT’ ‘r=’ INT ‘dir=’(‘RIGHT’ \|‘LEFT’) ‘spacing=’ INT ‘channelWidth=’INT ‘;’‘H’ ‘BANK’ ID ‘of’ INT ‘PORT’ ‘r=’ INT ‘dir=’ (‘UP’\|‘DOWN’) ‘spacing=’ INT ‘channelWidth=’ INT ‘;’ |
-| Cell Trap Bank                  | (‘V’ \|‘H’) ‘BANK’ ID ‘of’ INT ‘CELL TRAP’ ‘num-Chambers=’ INT ‘chamberWidth=’ INT ‘chamber-Length=’ INT ‘chamberSpacing=’ INT ‘spacing=’ INT‘channelWidth=’ INT ‘;’                                     |
-| Mux                             | (‘V’ \|‘H’) ‘MUX’ ID INT ‘to’ INT ‘spacing=’ INT‘flowChannelWidth=’ INT ‘controlChannelWidth=’ INT‘;’                                                                                                    |
-| Tree                            | (‘V’ \|‘H’) ‘TREE’ ID INT ‘to’ INT ‘spacing=’ INT‘flowChannelWidth=’ INT ‘;’                                                                                                                             |
-| Logic Array                     | ‘LOGIC ARRAY’ ID ‘flowChannelWidth=’ INT ‘con-trolChannelWidth=’ INT ‘chamberLength=’ INT ‘cham-berWidth=’ INT ‘r=’ INT ’;’                                                                              |
-| Gradient Generator              | (‘V’ \|‘H’) ‘GRADIENT GENERATOR’ ID INT ‘to’ INT‘numBends=’ INT ‘bendSpacing=’ INT ‘bendLength=’INT ‘channelWidth=’ INT ‘;’                                                                              |
-| T Droplet Generator             | (‘V’ \|‘H’) ’DROPLET GENERATOR’ ‘T’ ID ‘radius=’INT ‘oilChannelWidth=’ INT ‘waterChannelWidth=’INT ‘;’                                                                                                   |
-| Flow Focusing Droplet Generator | (‘V’ \|‘H’) ‘DROPLET GENERATOR’ ‘FLOW FOCUS’ID ‘radius=’ INT ‘oilChannelWidth=’ INT ‘waterChan-nelWidth=’ INT ‘angle=’ INT ‘length=’ INT ‘;’                                                             |
-| Rotary Pump                     | (‘V’ \|‘H’) ‘ROTARY PUMP’ ID ‘radius=’ INT‘flowChannelWidth=’ INT ‘controlChannelWidth=’ INT‘;’                                                                                                          |
+| Port Bank                       | `‘V’ ‘BANK’ ID ‘of’ INT ‘PORT’ ‘r=’ INT ‘dir=’(‘RIGHT’ \|‘LEFT’) ‘spacing=’ INT ‘channelWidth=’INT ‘;’‘H’ ‘BANK’ ID ‘of’ INT ‘PORT’ ‘r=’ INT ‘dir=’ (‘UP’\|‘DOWN’) ‘spacing=’ INT ‘channelWidth=’ INT ‘;’ `|
+| Cell Trap Bank                  | `(‘V’ \|‘H’) ‘BANK’ ID ‘of’ INT ‘CELL TRAP’ ‘num-Chambers=’ INT ‘chamberWidth=’ INT ‘chamber-Length=’ INT ‘chamberSpacing=’ INT ‘spacing=’ INT‘channelWidth=’ INT ‘;’  `                                   |
+| Mux                             | `(‘V’ \|‘H’) ‘MUX’ ID INT ‘to’ INT ‘spacing=’ INT‘flowChannelWidth=’ INT ‘controlChannelWidth=’ INT‘;’  `                                                                                                  |
+| Tree                            | `(‘V’ \|‘H’) ‘TREE’ ID INT ‘to’ INT ‘spacing=’ INT‘flowChannelWidth=’ INT ‘;’`                                                                                                                             |
+| Logic Array                     | `‘LOGIC ARRAY’ ID ‘flowChannelWidth=’ INT ‘con-trolChannelWidth=’ INT ‘chamberLength=’ INT ‘cham-berWidth=’ INT ‘r=’ INT ’;’`                                                                              |
+| Gradient Generator              | `(‘V’ \|‘H’) ‘GRADIENT GENERATOR’ ID INT ‘to’ INT‘numBends=’ INT ‘bendSpacing=’ INT ‘bendLength=’INT ‘channelWidth=’ INT ‘;’ `                                                                             |
+| T Droplet Generator             | `(‘V’ \|‘H’) ’DROPLET GENERATOR’ ‘T’ ID ‘radius=’INT ‘oilChannelWidth=’ INT ‘waterChannelWidth=’INT ‘;’  `                                                                                                 |
+| Flow Focusing Droplet Generator | `(‘V’ \|‘H’) ‘DROPLET GENERATOR’ ‘FLOW FOCUS’ID ‘radius=’ INT ‘oilChannelWidth=’ INT ‘waterChan-nelWidth=’ INT ‘angle=’ INT ‘length=’ INT ‘;’ `                                                            |
+| Rotary Pump                     | `(‘V’ \|‘H’) ‘ROTARY PUMP’ ID ‘radius=’ INT‘flowChannelWidth=’ INT ‘controlChannelWidth=’ INT‘;’   `                                                                                                       |
 
 #Description of the Predefined Modules
 
