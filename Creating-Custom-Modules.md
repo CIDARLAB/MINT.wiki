@@ -1,5 +1,7 @@
 # Tutorial to Import Custom Modules
 
+**NOTE:** This tutorial is intended with Fluigi in mind.
+
 ## Step 1 - Defining a Component
 
 ![Step 1](/CIDARLAB/mint/wiki/img/Creating-Custom-Modules/1.png)
