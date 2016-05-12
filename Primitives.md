@@ -86,7 +86,7 @@ of a flow channel, which would violates design rules for multilayer soft lithogr
 This structure is valid for valves made with multilayer soft lithography. Section 3.3.5
 covers valve designs for alternative fabrication methods.
 
-<img src="/CIDARLAB/mint/wiki/img/valve3D.jpg" width="500">
+
 
 | Primitive        | Syntax                                                                                                                                             |
 |------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
