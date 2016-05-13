@@ -48,7 +48,7 @@ A Mux represents the microfluidic multiplexer as described by Thorsen et al. (Th
 et al., 2002). It uses 2log 2 n control lines to select one of n flow channels. The
 parameters for declaring a Mux include number of flow lines to be selected from (1
 to n or n to 1), the orientation (vertical or horizontal), the flow channel width, the
-control channel width, and the spacing between the terminals. Spacing between the channels is constrained to a minimum of the spacing required by the given design rule parameters (see Table 5.1. Valves are sized according to flow channel width,
+control channel width, and the spacing between the terminals. Spacing between the channels is constrained to a minimum of the spacing required by the given design rule parameters. Valves are sized according to flow channel width,
 with the larger dimension being 3 times the flow channel width and the smaller
 dimension being 1.5 times the flow channel width. The Figure shows the parameters
 and terminal numbering for an 8 to 1 Mux and a 1 to 8 Mux.
