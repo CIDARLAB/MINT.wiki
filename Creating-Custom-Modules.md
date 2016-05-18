@@ -1,6 +1,6 @@
 # Tutorial to Import Custom Modules
 
-**NOTE:** This tutorial is intended with Fluigi in mind.
+**NOTE:** This tutorial is intended with the tool [Fluigi](/CIDARLAB/Fluigi/) in mind.
 
 ## Step 1 - Defining a Component
 
