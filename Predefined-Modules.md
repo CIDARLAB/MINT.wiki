@@ -9,7 +9,7 @@ only module that can be declared in the control layer is a PortBank.
 
 | Statement                       | Syntax                                                                                                                                                                                                   |
 |---------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Port Bank                       | `‘V’ ‘BANK’ ID ‘of’ INT ‘PORT’ ‘r=’ INT ‘dir=’(‘RIGHT’ \|‘LEFT’) ‘spacing=’ INT ‘channelWidth=’INT ‘;’‘H’ ‘BANK’ ID ‘of’ INT ‘PORT’ ‘r=’ INT ‘dir=’ (‘UP’\|‘DOWN’) ‘spacing=’ INT ‘channelWidth=’ INT ‘;’ `|
+| Port Bank                       | `‘V’ ‘BANK’ ID ‘of’ INT ‘PORT’ ‘r=’ INT ‘dir=’(‘RIGHT’ |‘LEFT’) ‘spacing=’ INT ‘channelWidth=’INT ‘;’‘H’ ‘BANK’ ID ‘of’ INT ‘PORT’ ‘r=’ INT ‘dir=’ (‘UP’|‘DOWN’) ‘spacing=’ INT ‘channelWidth=’ INT ‘;’ `|
 | Cell Trap Bank                  | `(‘V’ |‘H’) ‘BANK’ ID ‘of’ INT ‘CELL TRAP’ ‘num-Chambers=’ INT ‘chamberWidth=’ INT ‘chamber-Length=’ INT ‘chamberSpacing=’ INT ‘spacing=’ INT‘channelWidth=’ INT ‘;’  `                                   |
 | Mux                             | `(‘V’ |‘H’) ‘MUX’ ID INT ‘to’ INT ‘spacing=’ INT‘flowChannelWidth=’ INT ‘controlChannelWidth=’ INT‘;’  `                                                                                                  |
 | Tree                            | `(‘V’ |‘H’) ‘TREE’ ID INT ‘to’ INT ‘spacing=’ INT‘flowChannelWidth=’ INT ‘;’`                                                                                                                             |
