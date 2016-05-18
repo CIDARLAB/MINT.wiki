@@ -1,4 +1,4 @@
-Welcome to the mint wiki !
+Welcome to the MINT wiki !
 
 # Overview of the wiki:
 
