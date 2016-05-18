@@ -11,6 +11,32 @@ The Mint/netlist file is a plain text file that has the extension '.uf' (eg. dev
 1. Within each layer declare the components and channels on that layer.
 1. (Optional) Within each layer, set the position of the components in that layer.
 
+
+**Summary of the basic MINT device structure**
+
+```
+#Single Comments start with '#' symbol. There is no current support for multiline comments
+
+IMPORT nameofdevicetoimport
+
+DEVICE nameofthisdevice
+
+nameofdevicetoimport instance1, instance2, .... ;
+
+LAYER FLOW
+
+...
+
+END LAYER
+
+LAYER CONTROL
+
+...
+
+END LAYER
+
+```
+
 ## A Simple Device Tutorial
 
 <video src="/CIDARLAB/mint/wiki/img/Netlist-Rules-and-Examples/Mint-Example.mp4" width="640" height="400" controls preload></video>
@@ -38,28 +64,3 @@ The Mint/netlist file is a plain text file that has the extension '.uf' (eg. dev
 ### Step 6 - Create a Net to connect all the Control Layer Channels
 
 ![Step 1](/CIDARLAB/mint/wiki/img/Netlist-Rules-and-Examples/5c.png)
-
-**Summary of the basic MINT device structure**
-
-```
-#Single Comments start with '#' symbol. There is no current support for multiline comments
-
-IMPORT nameofdevicetoimport
-
-DEVICE nameofthisdevice
-
-nameofdevicetoimport instance1, instance2, .... ;
-
-LAYER FLOW
-
-...
-
-END LAYER
-
-LAYER CONTROL
-
-...
-
-END LAYER
-
-```
