@@ -45,7 +45,7 @@ END LAYER
 
 ![Step 1](/CIDARLAB/mint/wiki/img/Netlist-Rules-and-Examples/0c.png)
 
-### Step 2 - Create Ports and Cell Traps
+### Step 2 - Create Ports and Cell Traps in the Flow Layer
 
 ![Step 2](/CIDARLAB/mint/wiki/img/Netlist-Rules-and-Examples/1c.png)
 
