@@ -1,6 +1,6 @@
 # The Netlist
 
-The Mint/netlist file is a plain text file that has the extension '.uf' (eg. device.uf).
+The MINT/netlist file is a plain text file that has the extension '.uf' (eg. device.uf).
 
 **The basic structure of the netlist as follows:**
 
