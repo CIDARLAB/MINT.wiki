@@ -1,4 +1,4 @@
-Welcome to the MINT wiki !
+![MINT Logo](/CIDARLAB/mint/wiki/img/MINTLogo.png)
 
 # Overview of the wiki:
 
