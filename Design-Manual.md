@@ -1,4 +1,4 @@
-Optimum Grover valve dimensions:
+**Optimum Grover valve dimensions:**
 
 *Valve diameter: 4-5 times bigger than channel width
 
