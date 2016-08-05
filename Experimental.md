@@ -2,11 +2,18 @@
 
 ## Reaction Chamber
 
-Parameters: length , width
+**Syntax :**
+
+`REACTION CHAMBER <name> length=<INT> width=<INT> ;'`
+
 
 ## Diamond Reaction Chamber
 
-Parameters: channelwidth, length, width , H|V
+These are diamond shaped reaction chambers that can be used for imaging or optimised fluid flow.
+
+**Syntax : **
+
+`<V|H> DIAMOND REACTION CHAMBER <name> length=<INT> width=<INT> channelWidth=<INT> ; `
 
 ## Taper
 
@@ -14,22 +21,10 @@ Tapers are constrictions on the channel which follow the following formula-
 
 ![formula](http://mathurl.com/hafx57t.png)
 
-`(V|H) TAPER <name> maxWidthParam=<INT> taperingDegreeParam=<INT> lengthParam=<INT>  `
+**Syntax : **
 
-taperStat
-    :   orientation=('V'|'H') 'TAPER' ufnames taperStatParams ';'
-    ;
-
-taperStatParams
-    :   (taperStatParam)+
-    ;
+`<V|H> TAPER <name> maxWidthParam=<INT> taperingDegreeParam=<INT> lengthParam=<INT> ; `
 
 
-
-taperStatParam
-    :   maxWidthParam
-    |   taperingDegreeParam   
-    |   lengthParam
-    ;
 
 
