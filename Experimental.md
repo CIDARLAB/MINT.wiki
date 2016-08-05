@@ -23,7 +23,7 @@ Tapers are constrictions on the channel which follow the following formula-
 
 **Syntax :**
 
-`<V|H> TAPER <name> maxWidthParam=<INT> taperingDegreeParam=<INT> lengthParam=<INT> ; `
+`<V|H> TAPER <name> maxWidth=<INT> taperingDegree=<INT> channelLength=<INT> ; `
 
 
 
