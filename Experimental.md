@@ -14,7 +14,8 @@ Tapers are constrictions on the channel which follow the following formula-
 
 ![formula](http://mathurl.com/hafx57t.png)
 
-`(V|H) TAPER <name> maxWidthParam=INT tae`
+`(V|H) TAPER <name> maxWidthParam=<INT> taperingDegreeParam=<INT> lengthParam=<INT>  `
+
 taperStat
     :   orientation=('V'|'H') 'TAPER' ufnames taperStatParams ';'
     ;
