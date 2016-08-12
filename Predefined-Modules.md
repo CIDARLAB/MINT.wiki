@@ -86,6 +86,24 @@ the channel width. Additional parameters used to define the structure of each mi
 
 <img src="/CIDARLAB/mint/wiki/img/gradGen.jpg" width="500">
 
+```
+"params": {
+            "orientation": "V|H",
+            "in": INT,
+            "numberOfBends": INT,
+            "bendSpacing": INT,
+            "channelWidth": INT,
+            "width": INT,
+            "length": INT,
+            "focus": true|false,
+            "position": [
+              INT,
+              INT
+            ]
+}
+```
+
+
 ##Droplet generator
 Droplet generators are used to create droplets of water emulsified in oil for droplet or
 digital flow-based microfluidic experiments, the details of which are given by Squires
