@@ -28,7 +28,17 @@ of the channels connecting to it. Up to four channels may intersect at a node. A
 diagram of the numbering and locations of the terminals is shown in the Figure.
 Multiple nodes may be declared in the statement.
 
+```
+          "params": {
+            "width": INT,
+            "length":INT,
+            "position": [
+              INT,
+              INT
+            ]
+          }
 
+```
 
 ##Cell Trap
 A CellTrap represents a structure for growing cells for microscopy. I based this
