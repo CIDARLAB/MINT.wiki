@@ -19,6 +19,16 @@ radius, which must be given in microns. A diagram of the parameters and numberin
 and location of the terminals is shown in the Figure. Multiple ports may be declared 
 in the same statement provided they have the same radius.
 
+```
+"params": {
+            "portRadius": 10,
+            "position": [
+              210,
+              210
+            ]
+}
+```
+
 <img src="/CIDARLAB/mint/wiki/img/portNode.jpg" width="500">
 
 ##Node
