@@ -64,3 +64,10 @@ END LAYER
 ### Step 6 - Create a Net to connect all the Control Layer Channels
 
 ![Step 1](/CIDARLAB/mint/wiki/img/Netlist-Rules-and-Examples/5c.png)
+
+## Specifying Fixed Positions
+
+MINT allows the designer to fix the position of a component through the `SET` statement.
+
+*Syntax*
+`ufname SET X=INT Y=INT`
