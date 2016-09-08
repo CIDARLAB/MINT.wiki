@@ -69,5 +69,6 @@ END LAYER
 
 MINT allows the designer to fix the position of a component through the `SET` statement.
 
-*Syntax*
+**Syntax**
+
 `ufname SET X=INT Y=INT`
