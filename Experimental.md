@@ -13,7 +13,7 @@ These are diamond shaped reaction chambers that can be used for imaging or optim
 
 **Syntax :**
 
-`<V|H> DIAMOND REACTION CHAMBER <name> length=<INT> width=<INT> channelWidth=<INT> ; `
+`<V|H> DIAMOND CHAMBER <name> length=<INT> width=<INT> channelWidth=<INT> ; `
 
 ## Taper
 
