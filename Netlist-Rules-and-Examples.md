@@ -39,6 +39,8 @@ END LAYER
 
 ## A Simple Device Tutorial
 
+_Note: The full example in text is given right after this tutorial._
+
 <video src="/CIDARLAB/mint/wiki/img/Netlist-Rules-and-Examples/Mint-Example.mp4" width="640" height="400" controls preload></video>
 
 ### Step 1 - Create a device
@@ -64,6 +66,30 @@ END LAYER
 ### Step 6 - Create a Net to connect all the Control Layer Channels
 
 ![Step 1](/CIDARLAB/mint/wiki/img/Netlist-Rules-and-Examples/5c.png)
+
+### net_test.uf
+
+```
+DEVICE net_test
+
+LAYER FLOW
+PORT p1, p2 r=100;
+V LONG CELL TRAP ct1 numChambers=10 chamberWidth=100 chamberLength=100 chamberSpacing=50 channelWidth=100;
+
+CHANNEL c1 from p1 3 to ct1 1 w=100;
+CHANNEL c2 from ct1 2 to p2 1 w=100;
+
+END LAYER
+
+LAYER CONTROL
+PORT p3 r=100;
+VALVE v1 on c1 w=300 l=100;
+VALVE v2 on c2 w=300 l=100;
+NET net1 from p3 1 to v1 4, v2 4 channelWidth=50;
+END LAYER
+```
+
+
 
 ## Specifying Fixed Positions
 
