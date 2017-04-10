@@ -19,10 +19,10 @@ only module that can be declared in the control layer is a PortBank.
 | Flow Focusing Droplet Generator | `(‘V’ |‘H’) ‘DROPLET GENERATOR’ ‘FLOW FOCUS’ID ‘radius=’ INT ‘oilChannelWidth=’ INT ‘waterChan-nelWidth=’ INT ‘angle=’ INT ‘length=’ INT ‘;’ `                                                            |
 | Rotary Pump                     | `(‘V’ |‘H’) ‘ROTARY PUMP’ ID ‘radius=’ INT‘flowChannelWidth=’ INT ‘controlChannelWidth=’ INT‘;’   `                                                                                                       |
 
-#Description of the Predefined Modules
+# Description of the Predefined Modules
 
 
-##Bank
+## Bank
 A Bank represents a set of repeated components with the same parameters placed
 a fixed distance from each other either vertically or horizontally. Key parameters
 include the number of components, the distance between terminals, and the width of
@@ -43,7 +43,7 @@ same parameters. The Figure shows the terminal numbering.
 <img src="/CIDARLAB/mint/wiki/img/cellTrapBank.jpg" width="500">
 
 
-##Mux
+## Mux
 A Mux represents the microfluidic multiplexer as described by Thorsen et al. (Thorsen
 et al., 2002). It uses 2log 2 n control lines to select one of n flow channels. The
 parameters for declaring a Mux include number of flow lines to be selected from (1
@@ -56,7 +56,7 @@ and terminal numbering for an 8 to 1 Mux and a 1 to 8 Mux.
 <img src="/CIDARLAB/mint/wiki/img/mux1.jpg" width="400">
 <img src="/CIDARLAB/mint/wiki/img/mux2.jpg" width="400">
 
-##Tree
+## Tree
 The structure of a Tree is that of a Mux without the control layer. A Tree has all
 the parameters of a Mux except the control channel width. The Figure shows the
 parameters and the terminal numbering.
@@ -64,7 +64,7 @@ parameters and the terminal numbering.
 <img src="/CIDARLAB/mint/wiki/img/tree1.jpg" width="400">
 <img src="/CIDARLAB/mint/wiki/img/tree2.jpg" width="400">
 
-##Logic array
+## Logic array
 The LogicArray is a structure for controlling flows between four square cell traps and
 an input. The cell traps are meant to contain biological Boolean logic. Each valve
 is controlled individually, and the structure can direct flow between any two or more
@@ -72,7 +72,7 @@ cell traps. The key parameters include the length and width of the cell traps, t
 
 <img src="/CIDARLAB/mint/wiki/img/logicArray.jpg" width="500">
 
-##Gradient Generator
+## Gradient Generator
 The GradientGenerator is based on the design by Dertinger et al. (Dertinger et al.,
 2001). The arrangement of serpentine mixers generates a gradient of concentrations
 at the output channel. This is one of three modules that contain internal structures
@@ -104,7 +104,7 @@ the channel width. Additional parameters used to define the structure of each mi
 ```
 
 
-##Droplet generator
+## Droplet generator
 Droplet generators are used to create droplets of water emulsified in oil for droplet or
 digital flow-based microfluidic experiments, the details of which are given by Squires
 and Quake (Squires and Quake, 2005). The two subclasses of droplet generators are
@@ -120,7 +120,7 @@ channels to connect at angles other than right angles.
 <img src="/CIDARLAB/mint/wiki/img/droplet1.jpg" width="400">
 <img src="/CIDARLAB/mint/wiki/img/droplet2.jpg" width="400">
 
-##Rotary pump
+## Rotary pump
 The RotaryPump represents an active mixing structure as described in Urbanski et
 al. (Urbanski et al., 2006) where actuated valves around a ring mix the fluid inside
 the ring. The key parameters are the radius of the ring, the flow channel width,
@@ -129,13 +129,13 @@ width. Parameters and terminal numbering are shown in the Figure.
 
 <img src="/CIDARLAB/mint/wiki/img/rotary.jpg" width="500">
 
-##Via
+## Via
 The Via is a structure that allows channels on the flow layer to connect to channels
 on the control layer. The terminal numbering is given in the Figure. Multiple vias may be declared in the same statement.
 
 <img src="/CIDARLAB/mint/wiki/img/via.jpg" width="500">
 
-##Transposer
+## Transposer
 The Transposer is a structure designed to reconfigure flows between two inputs.
 When valves v2, v3, v4, v5 are closed, and valves v1 and v6 are open, the input at
 in1 connects to out1, and the input at in2 connects to out2. By opening v2, v3, v4,
