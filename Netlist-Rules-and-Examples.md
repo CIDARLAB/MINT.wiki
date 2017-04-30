@@ -97,4 +97,4 @@ MINT allows the designer to fix the position of a component through the `SET` st
 
 **Syntax**
 
-`ufname SET X=INT Y=INT`
+`ufname SET X INT Y INT`
