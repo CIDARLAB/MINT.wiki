@@ -25,6 +25,8 @@ Tapers are constrictions on the channel which follow the following formula-
 
 `<V|H> TAPER <name> maxWidth=<INT> taperingDegree=<INT> channelLength=<INT> ; `
 
+## FAN
 
+## FORK
 
 
