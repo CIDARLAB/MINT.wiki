@@ -57,7 +57,7 @@ and terminal numbering for an 8 to 1 Mux and a 1 to 8 Mux.
 <img src="/CIDARLAB/mint/wiki/img/mux2.jpg" width="400">
 
 ## Tree
-The structure of a Tree is that of a Mux without the control layer. A Tree has all
+A tree can only be used on the flow layer. The structure of a Tree is that of a Mux without the control layer. A Tree has all
 the parameters of a Mux except the control channel width. The Figure shows the
 parameters and the terminal numbering.
 
