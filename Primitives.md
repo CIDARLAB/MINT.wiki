@@ -1,4 +1,4 @@
-#Syntax
+# Syntax
 
 | Primitive        | Syntax                                                                                                                                             |
 |------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -9,10 +9,10 @@
 | Mixer            | `(‘V’\|‘H’) ‘MIXER’ ID ‘numBends=’ INT ‘bendSpacing=’ INT ‘bendLength=’ INT ‘channelWidth=’ INT ‘;’                                                `|
 | Valve            |` ‘VALVE’ ID ‘on’ ID ‘w=’ INT ‘l=’ INT ‘;’   `                                                                                                        |
 
-#Description of the Primitives
+# Description of the Primitives
 
 
-##Port
+## Port
 A Port represents a location on the device where fluid or air may enter and leave. Port
 objects may be declared on both the flow and control layer. It has one parameter, the
 radius, which must be given in microns. A diagram of the parameters and numbering
@@ -31,7 +31,7 @@ in the same statement provided they have the same radius.
 
 <img src="/CIDARLAB/mint/wiki/img/portNode.jpg" width="500">
 
-##Node
+## Node
 A Node represents a location on the device where one or more channels on the same
 layer may intersect. It has no parameters, and its size is determined by the widths
 of the channels connecting to it. Up to four channels may intersect at a node. A
@@ -50,7 +50,7 @@ Multiple nodes may be declared in the statement.
 
 ```
 
-##Cell Trap
+## Cell Trap
 A CellTrap represents a structure for growing cells for microscopy. I based this
 structure on the cell trap design from the Hasty Lab (Prindle et al., 2012; Danino
 et al., 2010). It has multiple small chambers flanking a wider and deeper channel,
@@ -75,7 +75,7 @@ but this structure is restricted to 4 chambers only.
 
 <img src="/CIDARLAB/mint/wiki/img/cellTrapS.jpg" width="300">
 
-##Mixer
+## Mixer
 A Mixer represents a serpentine mixer used for mixing two fluids. The details of the
 fluid mechanics of this structure are given by Squire et al. (Squires and Quake, 2005).
 The key parameters are the number of bends, the spacing distance between bends,
@@ -85,7 +85,7 @@ parameters and terminal numbering are in the Figure.
 
 <img src="/CIDARLAB/mint/wiki/img/mixer.jpg" width="500">
 
-##Valve
+## Valve
 A Valve represents a location on the control layer that may be distended through
 application of pneumatic pressure to form a seal on the flow layer. The full mechanics
 of this is described by Thorsen and Quake (Thorsen et al., 2002). This may only be
@@ -112,7 +112,7 @@ covers valve designs for alternative fabrication methods.
 |------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
 | Channel             | `'Channel’ ID from ID INT to ID INT 'w='INT ‘;’  `                                                                                                             |
 
-##Channel
+## Channel
 
 A Channel represents a connection between two structures on a microfluidic device.
 A channel goes from a terminal on a source component to a terminal on a target
@@ -123,7 +123,7 @@ and may only connect at 90 degree angles.
 
 <img src="/CIDARLAB/mint/wiki/img/channel.jpg" width="500">
 
-##Net
+## Net
 A Net represents a set of channels originating from a single source. All channels in
 a net share the same source component and the same source terminal. A Net may
 only be declared on the control layer at this time. The Figure shows the usage of the
